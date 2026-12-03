@@ -1,3 +1,5 @@
+
+
 public class VendingMachine {
     private Inventory inv;
     private double balance;
